@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Student Registration</h1>
+    <p>Rungta International Skills University</p>
+  </header>
+
+  <main>
+    <form action="#" method="post" class="form-card">
+      <h2>Fill in your details</h2>
+
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+        <div class="field">
+          <label for="course">Course</label>
+          <select id="course" name="course" required>
+            <option value="">-- Select a course --</option>
+            <option>B.Tech Computer Science</option>
+            <option>BCA</option>
+            <option>B.Sc IT</option>
+            <option>MCA</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">Gender</span>
+        <div class="radios">
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+      </div>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <section class="table-card">
+      <h2>Registered Students</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Roll Number</th>
+            <th>Course</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Subham Kumar</td>
+            <td>101</td>
+            <td>B.Tech Computer Science</td>
+          </tr>
+          <tr>
+            <td>Rahul Sharma</td>
+            <td>102</td>
+            <td>BCA</td>
+          </tr>
+          <tr>
+            <td>Priya Singh</td>
+            <td>103</td>
+            <td>B.Sc IT</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

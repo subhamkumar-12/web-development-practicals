@@ -1,0 +1,102 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1b2430;
+  background: linear-gradient(135deg, #0f2027, #203a43 55%, #2c5364);
+}
+
+.card {
+  display: flex;
+  width: 100%;
+  max-width: 900px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* left side */
+.profile {
+  flex: 0 0 300px;
+  text-align: center;
+  padding: 40px 24px;
+  color: #ffffff;
+  background: linear-gradient(160deg, #11998e, #0b5f6b);
+}
+
+.photo {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 50%;
+  border: 5px solid #ffffff;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.25);
+}
+
+.profile h1 {
+  margin: 22px 0 4px;
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+}
+
+.role { margin: 0 0 24px; opacity: 0.9; }
+
+.btn {
+  display: inline-block;
+  padding: 11px 26px;
+  border-radius: 30px;
+  background-color: #f9c846;
+  color: #14323a;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s, background-color 0.2s;
+}
+.btn:hover { transform: translateY(-3px); background-color: #ffd96b; }
+
+/* right side */
+.details { flex: 1; padding: 36px 38px; }
+
+.details h2 {
+  margin: 0 0 10px;
+  padding-left: 12px;
+  border-left: 5px solid #11998e;
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  color: #0b5f6b;
+}
+
+.details p { line-height: 1.7; margin: 0 0 26px; }
+
+.edu { list-style: none; padding: 0; margin: 0 0 26px; }
+.edu li {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  background-color: #f1f7f8;
+  border-radius: 8px;
+}
+.edu span { font-size: 0.9rem; color: #546672; }
+
+.hobbies { list-style: none; display: flex; gap: 10px; flex-wrap: wrap; padding: 0; margin: 0; }
+.hobbies li {
+  padding: 8px 20px;
+  border-radius: 30px;
+  background-color: #0b5f6b;
+  color: #ffffff;
+}
+.hobbies li:nth-child(2) { background-color: #c0392b; }
+
+@media (max-width: 720px) {
+  .card { flex-direction: column; }
+  .profile { flex-basis: auto; }
+  .details { padding: 28px 22px; }
+}
